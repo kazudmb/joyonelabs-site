@@ -27,3 +27,23 @@ Flutter アプリ本体の `web/` ディレクトリとは用途が違うため�
 - `https://joyonelabs.com/privacy.html` が表示できることを確認してからアプリ内URLを差し替える
 - `https://joyonelabs.com/app-ads.txt` が表示できることを確認する
 
+## GitHub Pages DNS 設定
+
+GitHub Pages 側の custom domain は `joyonelabs.com` にする。
+
+Xserver DNS では apex domain の `joyonelabs.com` に次の `A` レコードを設定する。
+
+| 種別 | ホスト名 | 値 |
+| --- | --- | --- |
+| A | 空欄または `@` | `185.199.108.153` |
+| A | 空欄または `@` | `185.199.109.153` |
+| A | 空欄または `@` | `185.199.110.153` |
+| A | 空欄または `@` | `185.199.111.153` |
+
+`www.joyonelabs.com` も使う場合は、追加で次を設定する。
+
+| 種別 | ホスト名 | 値 |
+| --- | --- | --- |
+| CNAME | `www` | `kazudmb.github.io` |
+
+DNS 反映後、GitHub Pages の `Enforce HTTPS` を有効化する。DNS 反映には最大24時間かかる場合がある。
