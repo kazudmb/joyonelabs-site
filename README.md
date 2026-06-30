@@ -44,6 +44,6 @@ Xserver DNS では apex domain の `joyonelabs.com` に次の `A` レコード�
 
 | 種別 | ホスト名 | 値 |
 | --- | --- | --- |
-| CNAME | `www` | `kazudmb.github.io` |
+| CNAME | `www` | `joyonelabs.github.io` |
 
 DNS 反映後、GitHub Pages の `Enforce HTTPS` を有効化する。DNS 反映には最大24時間かかる場合がある。
